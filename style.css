@@ -254,6 +254,10 @@ h1 { font-size: clamp(2.5rem, 6.4vw, 4.4rem); letter-spacing: -1.5px; }
   .job-head .logo { padding: 6px 8px; border-radius: 10px; }
   .job-head .logo img { height: 22px; }
 }
+.card.wide { grid-column: 1 / -1; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.card.wide .logo { margin-bottom: 0; flex: 0 0 auto; }
+.card.wide > div:last-child { flex: 1 1 320px; }
+.card.wide .note { color: var(--muted); margin: 8px 0 0; font-size: .95rem; }
 .logo.icon { width: 64px; font-size: 1.8rem; background: linear-gradient(135deg, rgba(var(--particle), .25), rgba(61, 224, 200, .2)); }
 .when { font-size: .78rem; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: var(--accent-2); }
 .org { color: var(--muted); font-size: .92rem; margin: 0; }
