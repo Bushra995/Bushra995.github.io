@@ -27,7 +27,7 @@
   }));
 
   /* ---------- Typed role ---------- */
-  const words = ['Software Engineer', 'Software Engineer · Java & Spring Boot', 'Software Engineer · building with Claude'];
+  const words = ['Software Engineer', 'Prompt Engineer · building with Claude', 'AI / ML enthusiast', 'Java, Spring Boot & Python'];
   const typed = $('#typed');
   let w = 0, c = 0, del = false;
   function type() {
